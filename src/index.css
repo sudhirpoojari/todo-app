@@ -1,0 +1,50 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+
+}
+
+body{
+  background-color: #333;
+  color:#fff;
+}
+.main-wrappe{
+  max-width: 650px;
+  margin: auto;
+  padding: 20px 0;
+}
+.title{
+  text-align: center;
+  font-size: 50px;
+}
+.todos{
+  background-color: #f1f1f1;
+  padding :10px;
+  margin: 20px;
+
+}
+.todos-item{
+  background-color: #888;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+.todo-btn{
+  padding: 5px 10px;
+  border-radius: 10px;
+
+}
+.create-todo button{
+  padding: 5px 10px ;
+  border-radius: 10px;
+  margin-left: 10px;
+}
+
+.create-todo input{
+  font-size: 18px;
+  padding: 5px 10px;
+  padding-bottom: 5px;
+}
